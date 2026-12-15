@@ -152,6 +152,12 @@ The notebook tracks and visualizes:
 
 This project compares lightweight feature-based methods with deep learning models to assess which approach works best for AI-generated image detection. It is useful for research, experimentation, and benchmarking image authenticity detection pipelines.
 
+## Results
+
+- **98.72% accuracy** detecting AI-generated images with EfficientNet-B0 transfer learning
+- Grad-CAM heatmaps show which image regions drove each prediction, so the model's decisions can be checked and trusted
+- Compared against classical feature-based models (SVM, Random Forest, MLP), a custom CNN baseline and an ensemble
+
 ## Notes
 
 - The notebook is written to work on a local machine and uses a custom dataset path.
@@ -164,4 +170,4 @@ This project is provided for educational and research purposes.
 
 ## Author
 
-This project was developed as a hybrid image detection system for classifying real vs AI-generated images.
+**Srikanth Nenta**, AI Engineer · MSc Artificial Intelligence, University of East London · [LinkedIn](https://www.linkedin.com/in/srikanthnenta) · [GitHub](https://github.com/SRIKANTHNENTA)
